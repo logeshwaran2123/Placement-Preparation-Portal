@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block content %}<h2>{{ category }} Quiz</h2><p class="text-muted">Select one answer for each question.</p><form method="post">
+{% for q in questions %}{% set qi = loop.index0 %}<div class="feature mb-3"><h5>{{ loop.index }}. {{ q[0] }}</h5>{% for option in q[1] %}<label class="option"><input type="radio" name="q{{ qi }}" value="{{ loop.index0 }}" required> {{ option }}</label>{% endfor %}</div>{% endfor %}
+<button class="btn btn-primary btn-lg">Submit answers</button> <a class="btn btn-outline-secondary btn-lg" href="{{ url_for('dashboard') }}">Cancel</a></form>{% endblock %}

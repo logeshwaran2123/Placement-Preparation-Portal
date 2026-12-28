@@ -1,0 +1,3 @@
+{% extends "base.html" %}{% block content %}<h2>HR Interview Practice</h2><p class="text-muted">Use these prompts to practise clear, honest answers.</p>
+{% for q,tip in questions %}<div class="feature mb-3"><h5>{{ loop.index }}. {{ q }}</h5><p class="mb-0 text-muted"><b>Tip:</b> {{ tip }}</p></div>{% endfor %}
+<a class="btn btn-primary" href="{{ url_for('dashboard') }}">Back to dashboard</a>{% endblock %}

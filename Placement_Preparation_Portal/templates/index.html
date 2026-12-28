@@ -1,0 +1,8 @@
+{% extends "base.html" %}{% block title %}Home | PrepPath{% endblock %}{% block content %}
+<section class="hero rounded-4 p-4 p-md-5 mb-4"><span class="eyebrow">YOUR CAREER STARTS HERE</span>
+<h1 class="display-5 fw-bold mt-2">Prepare smarter.<br>Walk into placements confidently.</h1>
+<p class="lead">Practise aptitude, strengthen technical basics and prepare for HR interviews in one student portal.</p>
+<a class="btn btn-primary btn-lg" href="{{ url_for('register') }}">Create free account</a> <a class="btn btn-outline-dark btn-lg" href="{{ url_for('login') }}">Login</a></section>
+<div class="row g-3"><div class="col-md-4"><div class="feature"><h4>🧠 Aptitude</h4><p>Build confidence with multiple-choice quizzes.</p></div></div>
+<div class="col-md-4"><div class="feature"><h4>💻 Technical</h4><p>Review programming, web and database basics.</p></div></div>
+<div class="col-md-4"><div class="feature"><h4>🎤 Interview</h4><p>Prepare for common HR questions.</p></div></div></div>{% endblock %}

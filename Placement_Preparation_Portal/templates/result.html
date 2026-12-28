@@ -1,0 +1,1 @@
+{% extends "base.html" %}{% block content %}<div class="auth text-center"><div style="font-size:3rem">🏆</div><h2>{{ category }} result</h2><h1 class="score">{{ score }} / {{ total }}</h1><p>Your result has been saved to your dashboard.</p><a class="btn btn-primary" href="{{ url_for('dashboard') }}">Back to dashboard</a></div>{% endblock %}
